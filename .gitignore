@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.bin
+*.safetensors
+exp/
+data/
+manifests/*.jsonl
+!manifests/SOURCES.md
+score/
+.venv/
+.env
+.DS_Store
+.idea/
+.vscode/

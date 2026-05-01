@@ -1,0 +1,14 @@
+torch>=2.3
+torchaudio>=2.3
+transformers>=4.42
+accelerate>=0.30
+peft>=0.11
+lhotse>=1.24
+k2>=1.24.4
+sentencepiece
+soundfile
+librosa>=0.10
+jiwer
+pyyaml
+tqdm
+numpy
