@@ -1,0 +1,15 @@
+# Whisper-large-v3 LoRA fine-tune config
+model_id: openai/whisper-large-v3
+lang_codes: [id, jv, su]
+sample_rate: 16000
+batch_size: 8
+grad_accum: 4
+lr: 1.0e-4
+epochs: 5
+warmup_steps: 200
+output_dir: exp/whisper-id-lora
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.05
+fp16: true
+bf16: false
