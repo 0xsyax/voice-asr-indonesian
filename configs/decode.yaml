@@ -1,0 +1,6 @@
+# Decoding config (k2 lattice rescoring)
+base: openai/whisper-large-v3
+beam: 5
+alpha: 0.5
+lm_path: lm/id_3gram.k2
+max_new_tokens: 440
